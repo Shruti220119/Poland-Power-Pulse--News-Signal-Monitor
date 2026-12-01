@@ -1,6 +1,25 @@
 {
- "updated": "2026-11-30T12:49:53+00:00",
+ "updated": "2026-12-01T03:28:44+00:00",
  "signals": [
+  {
+   "id": "live-313a0ec02b",
+   "date": "2026-11-30",
+   "title": "Polish city of Łódź to consider SMR deployment",
+   "summary": "The City of Łódź has signed a letter of intent with Orlen Synthos Green Energy to assess the potential deployment of up to four BWRX-300 small modular reactors in the city in central Poland.",
+   "links": [
+    {
+     "label": "World Nuclear News — article",
+     "url": "https://www.world-nuclear-news.org/articles/polish-city-of-lodz-to-consider-smr-deployment",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ORLEN"
+   ],
+   "publisher": "World Nuclear News",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-87699fe40f",
    "date": "2026-11-27",
