@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-01T03:28:44+00:00",
+ "updated": "2026-12-01T21:50:37+00:00",
  "signals": [
+  {
+   "id": "live-ecffe2b9ab",
+   "date": "2026-12-01",
+   "title": "British court approves extradition of opposition-linked suspect to Poland",
+   "summary": "Michał Kuczmierowski, who can still seek to appeal the decision, is accused of abusing his powers for financial gain.",
+   "links": [
+    {
+     "label": "Notes From Poland — article",
+     "url": "https://notesfrompoland.com/2026/12/01/british-court-approves-extradition-of-opposition-linked-suspect-to-poland/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "Notes From Poland",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-313a0ec02b",
    "date": "2026-11-30",
