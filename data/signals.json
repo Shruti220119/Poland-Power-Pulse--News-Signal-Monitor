@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-01T21:50:37+00:00",
+ "updated": "2026-12-02T17:13:09+00:00",
  "signals": [
+  {
+   "id": "live-eb06d562d9",
+   "date": "2026-12-02",
+   "title": "Baltica 2: secondary steel installed on all 111 foundations, turbines due from April 2027",
+   "summary": "PGE and Ørsted have installed more than 400 secondary structures on all 111 Baltica 2 foundations, around 75% of them made in Poland. Turbine installation is due to start in April 2027. The post Baltica 2: secondary steel installed on all 111 foundations, turbines due from April 2027 appeared first on Baltic Wind .",
+   "links": [
+    {
+     "label": "Baltic Wind — article",
+     "url": "https://balticwind.eu/baltica-2-secondary-steel-installed-on-all-111-foundations-turbines-due-from-april-2027/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "PGE",
+    "ORSTED"
+   ],
+   "publisher": "Baltic Wind",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-ecffe2b9ab",
    "date": "2026-12-01",
