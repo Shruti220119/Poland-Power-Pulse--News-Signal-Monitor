@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-02T17:13:09+00:00",
+ "updated": "2026-12-03T18:59:47+00:00",
  "signals": [
+  {
+   "id": "live-8e933daa90",
+   "date": "2026-12-03",
+   "title": "Ontario agreements support European SMR roll-outs",
+   "summary": "The Government of Ontario has formally announced the launch of Ontario Power Generation's new Origin Nuclear subsidiary - and its selection as the operator for a proposed fleet of 14 BWRX-300 small modular reactors at three sites in the UK, as well as supporting construction of up to 24 SMRs in Poland.",
+   "links": [
+    {
+     "label": "World Nuclear News — article",
+     "url": "https://www.world-nuclear-news.org/articles/ontario-agreements-support-european-smr-roll-outs",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "World Nuclear News",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-eb06d562d9",
    "date": "2026-12-02",
