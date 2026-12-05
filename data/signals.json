@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-04T18:38:05+00:00",
+ "updated": "2026-12-05T01:29:54+00:00",
  "signals": [
+  {
+   "id": "live-75bbba90c4",
+   "date": "2026-12-04",
+   "title": "Polish parliament rejects citizens’ bill to tighten hunting rules, exposing coalition divisions",
+   "summary": "The bill called for mandatory medical and psychological examinations for hunters.",
+   "links": [
+    {
+     "label": "Notes From Poland — article",
+     "url": "https://notesfrompoland.com/2026/12/04/polish-parliament-rejects-citizens-bill-to-tighten-hunting-rules-exposing-coalition-divisions/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "Notes From Poland",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-8e933daa90",
    "date": "2026-12-03",
