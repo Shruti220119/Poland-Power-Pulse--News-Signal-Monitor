@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-07T05:48:54+00:00",
+ "updated": "2026-12-07T18:12:20+00:00",
  "signals": [
+  {
+   "id": "live-e7cb995514",
+   "date": "2026-12-07",
+   "title": "Polish utility more than doubles storage target, scales back solar",
+   "summary": "Tauron is putting more weight on batteries, pumped hydro and flexible generation and less on solar, saying Poland's solar fleet already outstrips peak demand. The post Polish utility more than doubles storage target, scales back solar appeared first on Energy Storage .",
+   "links": [
+    {
+     "label": "ESS News — article",
+     "url": "https://www.ess-news.com/2026/12/07/polish-utility-more-than-doubles-storage-target-scales-back-solar/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "TAURON"
+   ],
+   "publisher": "ESS News",
+   "lang": "en",
+   "region": "National"
+  },
+  {
+   "id": "live-743e170d0d",
+   "date": "2026-12-07",
+   "title": "Polish opposition leader Kaczyński refuses to rule out coalition with radical-right Braun",
+   "summary": "Braun's pro-Russian positions had previously led Kaczyński to reject the idea of working with him.",
+   "links": [
+    {
+     "label": "Notes From Poland — article",
+     "url": "https://notesfrompoland.com/2026/12/07/polish-opposition-leader-kaczynski-refuses-to-rule-out-coalition-with-radical-right-braun/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "Notes From Poland",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-75bbba90c4",
    "date": "2026-12-04",
