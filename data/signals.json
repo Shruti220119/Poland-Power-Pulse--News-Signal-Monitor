@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-08T06:11:37+00:00",
+ "updated": "2026-12-08T18:54:33+00:00",
  "signals": [
+  {
+   "id": "live-ca7d90d529",
+   "date": "2026-12-08",
+   "title": "R.Power signs tolling deal with Statkraft for 1 GWh Polish battery",
+   "summary": "The 10-year deal takes Statkraft’s announced Polish battery tolling contracts to 2.6 GWh. The Norwegian utility also signed power purchase agreements for about 500 MWp of R.Power solar. The post R.Power signs tolling deal with Statkraft for 1 GWh Polish battery appeared first on Energy Storage .",
+   "links": [
+    {
+     "label": "ESS News — article",
+     "url": "https://www.ess-news.com/2026/12/08/r-power-signs-tolling-deal-with-statkraft-for-1-gwh-polish-battery/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "ESS News",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-e7cb995514",
    "date": "2026-12-07",
