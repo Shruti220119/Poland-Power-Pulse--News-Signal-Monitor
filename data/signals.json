@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-09T03:59:18+00:00",
+ "updated": "2026-12-09T17:46:05+00:00",
  "signals": [
+  {
+   "id": "live-7aeec6f222",
+   "date": "2026-12-09",
+   "title": "PSE publishes electricity market roadmap to prepare Polish grid for zero-emission mix by 2035",
+   "summary": "Polish TSO PSE has published its first Electricity Market Roadmap (MAPRE), proposing changes to balancing, congestion management, stability services and capacity mechanisms to prepare the grid for a zero-emission mix by 2035. The post PSE publishes electricity market roadmap to prepare Polish grid for zero-emission mix by 2035 appeared first on Baltic Wind .",
+   "links": [
+    {
+     "label": "Baltic Wind — article",
+     "url": "https://balticwind.eu/pse-publishes-electricity-market-roadmap-to-prepare-polish-grid-for-zero-emission-mix-by-2035/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "Baltic Wind",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-ca7d90d529",
    "date": "2026-12-08",
