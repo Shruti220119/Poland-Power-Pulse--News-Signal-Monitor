@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-10T07:18:10+00:00",
+ "updated": "2026-12-11T00:29:35+00:00",
  "signals": [
+  {
+   "id": "live-953de42ba1",
+   "date": "2026-12-10",
+   "title": "Polish utility weighs 380 MW to 750 MW for pumped hydro project",
+   "summary": "Tauron says its planned Rożnów II pumped-storage plant could be built at between 380 MW and 750 MW, with batteries making up the rest of its 3.2 GW storage target for 2035. The post Polish utility weighs 380 MW to 750 MW for pumped hydro project appeared first on Energy Storage .",
+   "links": [
+    {
+     "label": "ESS News — article",
+     "url": "https://www.ess-news.com/2026/12/10/polish-utility-weighs-380-mw-to-750-mw-for-pumped-hydro-project/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "TAURON"
+   ],
+   "publisher": "ESS News",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-7aeec6f222",
    "date": "2026-12-09",
