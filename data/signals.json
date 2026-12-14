@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-14T02:35:26+00:00",
+ "updated": "2026-12-14T18:22:07+00:00",
  "signals": [
+  {
+   "id": "live-e5f7f8c35b",
+   "date": "2026-12-14",
+   "title": "Polish opposition leader calls for “armed formation” that could “resist” government abuses",
+   "summary": "\"If we win [power], we need to build this,\" said Jarosław Kaczyński.",
+   "links": [
+    {
+     "label": "Notes From Poland — article",
+     "url": "https://notesfrompoland.com/2026/12/14/polish-opposition-leader-calls-for-armed-formation-that-could-resist-government-abuses/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "Notes From Poland",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-953de42ba1",
    "date": "2026-12-10",
