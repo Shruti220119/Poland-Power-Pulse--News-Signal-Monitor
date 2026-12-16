@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-16T07:05:07+00:00",
+ "updated": "2026-12-16T18:11:50+00:00",
  "signals": [
+  {
+   "id": "live-71e273c0ef",
+   "date": "2026-12-16",
+   "title": "R.Power energizes 300 MWh Jedwabno BESS in Poland with Sungrow",
+   "summary": "European independent power producer R.Power has energized its 150 MW Jedwabno battery energy storage system (BESS) in Poland, The post R.Power energizes 300 MWh Jedwabno BESS in Poland with Sungrow appeared first on Energy Storage .",
+   "links": [
+    {
+     "label": "ESS News — article",
+     "url": "https://www.ess-news.com/2026/12/16/r-power-energizes-300-mwh-jedwabno-bess-in-poland-with-sungrow/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "ESS News",
+   "lang": "en",
+   "region": "National"
+  },
+  {
+   "id": "live-0fce918dd7",
+   "date": "2026-12-16",
+   "title": "Poland signs deal with Taiwan’s Foxconn to develop Polish-made electric vehicles",
+   "summary": "Production is scheduled to start by 2029.",
+   "links": [
+    {
+     "label": "Notes From Poland — article",
+     "url": "https://notesfrompoland.com/2026/12/16/poland-signs-deal-with-taiwans-foxconn-to-develop-polish-made-electric-vehicles/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "Notes From Poland",
+   "lang": "en",
+   "region": "National"
+  },
+  {
+   "id": "live-a6062f3a68",
+   "date": "2026-12-16",
+   "title": "Approval sought for Polish SMR project",
+   "summary": "An application has been submitted to Poland's Minister of Energy Miłosz Motyka for a decision-in-principle on the construction of a nuclear power plant comprising six BWRX-300 small modular reactors at Pątnów.",
+   "links": [
+    {
+     "label": "World Nuclear News — article",
+     "url": "https://www.world-nuclear-news.org/articles/approval-sought-for-polish-smr-project",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "World Nuclear News",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-fce2a20ebb",
    "date": "2026-12-15",
