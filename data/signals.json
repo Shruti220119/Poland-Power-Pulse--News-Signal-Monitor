@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-17T00:27:36+00:00",
+ "updated": "2026-12-17T06:23:26+00:00",
  "signals": [
+  {
+   "id": "live-4785d47421",
+   "date": "2026-12-17",
+   "title": "ONDE monitors 600 MW Polish battery storage build with autonomous drones and AI",
+   "summary": "ONDE is using autonomous drones and AI to track construction of a 600 MW / 2,400 MWh battery storage project in central Poland, due online in 2027. The post ONDE monitors 600 MW Polish battery storage build with autonomous drones and AI appeared first on Baltic Wind .",
+   "links": [
+    {
+     "label": "Baltic Wind — article",
+     "url": "https://balticwind.eu/onde-monitors-600-mw-polish-battery-storage-build-with-autonomous-drones-and-ai/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "Baltic Wind",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-71e273c0ef",
    "date": "2026-12-16",
