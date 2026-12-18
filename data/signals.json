@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-18T07:40:05+00:00",
+ "updated": "2026-12-18T14:37:38+00:00",
  "signals": [
+  {
+   "id": "live-99382e57c5",
+   "date": "2026-12-18",
+   "title": "Poland’s solar capacity to overtake coal in 2027",
+   "summary": "Analysis by GlobalData forecasts Poland's solar capacity to grow at a compound annual growth rate of around 8% to 2035, with growth to be led by larger-scale market segments. The post Poland’s solar capacity to overtake coal in 2027 appeared first on pv magazine Global .",
+   "links": [
+    {
+     "label": "pv magazine — article",
+     "url": "https://www.pv-magazine.com/2026/12/18/polands-solar-capacity-to-overtake-coal-in-2027/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "pv magazine",
+   "lang": "en",
+   "region": "National"
+  },
+  {
+   "id": "live-4ae7a3746c",
+   "date": "2026-12-18",
+   "title": "Polish state energy firms Orlen and Tauron hit by cyberattacks",
+   "summary": "Orlen believes Russian hackers are behind the incident.",
+   "links": [
+    {
+     "label": "Notes From Poland — article",
+     "url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ORLEN",
+    "TAURON"
+   ],
+   "publisher": "Notes From Poland",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-4785d47421",
    "date": "2026-12-17",
