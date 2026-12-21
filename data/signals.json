@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-21T09:22:39+00:00",
+ "updated": "2026-12-21T19:17:43+00:00",
  "signals": [
+  {
+   "id": "live-5dc2cff06b",
+   "date": "2026-12-21",
+   "title": "Polish 410 MWh BESS opts for dual revenues: BKW provides revenue guarantee, Capalo AI trades markets",
+   "summary": "Under a trilateral agreement, OX2 is developing a 100 MW Polish battery with bankable guarantees and merchant revenue on top The post Polish 410 MWh BESS opts for dual revenues: BKW provides revenue guarantee, Capalo AI trades markets appeared first on Energy Storage .",
+   "links": [
+    {
+     "label": "ESS News — article",
+     "url": "https://www.ess-news.com/2026/12/21/polish-410-mwh-bess-opts-for-dual-revenues-bkw-provides-revenue-guarantee-capalo-ai-trades-markets/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "ESS News",
+   "lang": "en",
+   "region": "National"
+  },
+  {
+   "id": "live-a709b65dff",
+   "date": "2026-12-21",
+   "title": "Poland names Russian FSB unit behind attacks on 30 solar and wind farms",
+   "summary": "The Polish government says a Russian intelligence unit carried out the December 2025 attacks on at least 30 wind and solar farms, as renewable operators work toward new cybersecurity obligations under the country's NIS2 law. The post Poland names Russian FSB unit behind attacks on 30 solar and wind farms appeared first on pv magazine Global .",
+   "links": [
+    {
+     "label": "pv magazine — article",
+     "url": "https://www.pv-magazine.com/2026/12/21/poland-names-russian-fsb-unit-behind-attacks-on-30-solar-and-wind-farms/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "pv magazine",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-99382e57c5",
    "date": "2026-12-18",
