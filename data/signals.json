@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-22T01:41:56+00:00",
+ "updated": "2026-12-22T08:22:25+00:00",
  "signals": [
+  {
+   "id": "live-6eb82980bb",
+   "date": "2026-12-22",
+   "title": "Baltica 2: all four offshore substations installed in the Polish Baltic Sea",
+   "summary": "All four Baltica 2 offshore substations, weighing around 14,000 tonnes in total, are in place. Offshore commissioning follows, with first power expected in the second quarter of 2027. The post Baltica 2: all four offshore substations installed in the Polish Baltic Sea appeared first on Baltic Wind .",
+   "links": [
+    {
+     "label": "Baltic Wind — article",
+     "url": "https://balticwind.eu/baltica-2-all-four-offshore-substations-installed-in-the-polish-baltic-sea/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "Baltic Wind",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-5dc2cff06b",
    "date": "2026-12-21",
