@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:22:25+00:00",
+ "updated": "2026-12-22T16:01:19+00:00",
  "signals": [
   {
    "id": "live-6eb82980bb",
@@ -17,6 +17,25 @@
     "ALL"
    ],
    "publisher": "Baltic Wind",
+   "lang": "en",
+   "region": "National"
+  },
+  {
+   "id": "live-976918e1cc",
+   "date": "2026-12-22",
+   "title": "Poland: EDP and Met Group sign tolling agreement across two projects",
+   "summary": "Deal covers projects with combined capacity of over 660 MWh. It provides additional revenue security for two battery storage projects with contracts secured through Poland’s capacity market. The post Poland: EDP and Met Group sign tolling agreement across two projects appeared first on Energy Storage .",
+   "links": [
+    {
+     "label": "ESS News — article",
+     "url": "https://www.ess-news.com/2026/12/22/poland-edp-and-met-group-sign-tolling-agreement-across-two-projects/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "EDPR"
+   ],
+   "publisher": "ESS News",
    "lang": "en",
    "region": "National"
   },
