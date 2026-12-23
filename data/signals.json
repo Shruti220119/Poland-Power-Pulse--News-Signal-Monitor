@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-23T08:15:05+00:00",
+ "updated": "2026-12-23T15:54:45+00:00",
  "signals": [
+  {
+   "id": "live-64cb511ecc",
+   "date": "2026-12-23",
+   "title": "Ocean Winds to take 50% of PGE’s 1.3 GW Baltica 9+ offshore wind project",
+   "summary": "Ocean Winds is to acquire half of Baltica 9+, PGE's 1.3 GW offshore wind project in the Baltic Sea. Commissioning is planned by the end of 2032. The post Ocean Winds to take 50% of PGE’s 1.3 GW Baltica 9+ offshore wind project appeared first on Baltic Wind .",
+   "links": [
+    {
+     "label": "Baltic Wind — article",
+     "url": "https://balticwind.eu/ocean-winds-to-take-50-of-pges-1-3-gw-baltica-9-offshore-wind-project/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "PGE"
+   ],
+   "publisher": "Baltic Wind",
+   "lang": "en",
+   "region": "National"
+  },
+  {
+   "id": "live-4817fab87c",
+   "date": "2026-12-23",
+   "title": "PSEW2027 wind energy conference moves to Sopot, with around 3,000 participants expected",
+   "summary": "Poland's PSEW wind energy conference will take place in Sopot on 1-3 June 2027. The organisers expect around 3,000 participants and 250 panellists. The post PSEW2027 wind energy conference moves to Sopot, with around 3,000 participants expected appeared first on Baltic Wind .",
+   "links": [
+    {
+     "label": "Baltic Wind — article",
+     "url": "https://balticwind.eu/psew2027-wind-energy-conference-moves-to-sopot-with-around-3000-participants-expected/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "Baltic Wind",
+   "lang": "en",
+   "region": "National"
+  },
+  {
+   "id": "live-19bd4f5242",
+   "date": "2026-12-23",
+   "title": "Skyborn to replace Ørsted as PGE’s partner in the 1 GW Baltica 3 offshore wind farm",
+   "summary": "Skyborn Renewables is to take over Ørsted's 50 per cent stake in Baltica 3, becoming PGE's new partner in the 1,045 MW Polish offshore wind farm. The post Skyborn to replace Ørsted as PGE’s partner in the 1 GW Baltica 3 offshore wind farm appeared first on Baltic Wind .",
+   "links": [
+    {
+     "label": "Baltic Wind — article",
+     "url": "https://balticwind.eu/skyborn-to-replace-orsted-as-pges-partner-in-the-1-gw-baltica-3-offshore-wind-farm/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "PGE",
+    "ORSTED"
+   ],
+   "publisher": "Baltic Wind",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-6eb82980bb",
    "date": "2026-12-22",
