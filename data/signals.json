@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-27T09:08:59+00:00",
+ "updated": "2026-12-27T16:26:47+00:00",
  "signals": [
+  {
+   "id": "live-091aa6c2d5",
+   "date": "2026-12-27",
+   "title": "PGE to partner on energy complex with storage and renewables for Poland’s new central airport",
+   "summary": "PGE and airport company CPK have signed a term sheet for Port Polska Energia, a joint energy complex with a power network, renewables, storage and backup supply. The post PGE to partner on energy complex with storage and renewables for Poland’s new central airport appeared first on Baltic Wind .",
+   "links": [
+    {
+     "label": "Baltic Wind — article",
+     "url": "https://balticwind.eu/pge-to-partner-on-energy-complex-with-storage-and-renewables-for-polands-new-central-airport/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "PGE"
+   ],
+   "publisher": "Baltic Wind",
+   "lang": "en",
+   "region": "National"
+  },
+  {
+   "id": "live-d1ff74734d",
+   "date": "2026-12-27",
+   "title": "Axpo confirms theft of customer data in Poland after cyberattack, power supply unaffected",
+   "summary": "Attackers stole data of Axpo's business partners in Poland and, for a small group of Polish employees, identity numbers. Grids, power plants and energy supplies were not affected. The post Axpo confirms theft of customer data in Poland after cyberattack, power supply unaffected appeared first on Baltic Wind .",
+   "links": [
+    {
+     "label": "Baltic Wind — article",
+     "url": "https://balticwind.eu/axpo-confirms-theft-of-customer-data-in-poland-after-cyberattack-power-supply-unaffected/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "AXPO"
+   ],
+   "publisher": "Baltic Wind",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-a71734409d",
    "date": "2026-12-26",
