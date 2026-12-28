@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-28T07:17:53+00:00",
+ "updated": "2026-12-28T18:00:34+00:00",
  "signals": [
+  {
+   "id": "live-cc57ef6231",
+   "date": "2026-12-28",
+   "title": "Object that hit Poland likely Russian jet-powered attack drone armed with warhead, say investigators",
+   "summary": "The UAV exploded, damaging buildings but not causing any injuries.",
+   "links": [
+    {
+     "label": "Notes From Poland — article",
+     "url": "https://notesfrompoland.com/2026/12/28/object-that-hit-poland-likely-russian-jet-powered-attack-drone-armed-with-warhead-say-investigators/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "Notes From Poland",
+   "lang": "en",
+   "region": "National"
+  },
+  {
+   "id": "live-965a63ddcb",
+   "date": "2026-12-28",
+   "title": "Tauron begins notifying customers after data breach at two electricity sales companies",
+   "summary": "Tauron is contacting customers whose personal data was affected by a cybersecurity incident at its two sales companies. Online account passwords and customers' bank account numbers were not affected, it says. The post Tauron begins notifying customers after data breach at two electricity sales companies appeared first on Baltic Wind .",
+   "links": [
+    {
+     "label": "Baltic Wind — article",
+     "url": "https://balticwind.eu/tauron-begins-notifying-customers-after-data-breach-at-two-electricity-sales-companies/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "TAURON"
+   ],
+   "publisher": "Baltic Wind",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-091aa6c2d5",
    "date": "2026-12-27",
