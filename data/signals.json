@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-30T03:21:21+00:00",
+ "updated": "2026-12-30T11:02:34+00:00",
  "signals": [
+  {
+   "id": "live-86bea52b28",
+   "date": "2026-12-30",
+   "title": "PSE and TAURON to test local energy balancing in Kamienna Góra under regulatory sandbox",
+   "summary": "Poland's energy regulator has approved a pilot Local Balancing Area in Kamienna Góra. PSE and TAURON Dystrybucja will test whether local coordination can ease pressure on the grid. The post PSE and TAURON to test local energy balancing in Kamienna Góra under regulatory sandbox appeared first on Baltic Wind .",
+   "links": [
+    {
+     "label": "Baltic Wind — article",
+     "url": "https://balticwind.eu/pse-and-tauron-to-test-local-energy-balancing-in-kamienna-gora-under-regulatory-sandbox/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "TAURON"
+   ],
+   "publisher": "Baltic Wind",
+   "lang": "en",
+   "region": "National"
+  },
+  {
+   "id": "live-f48b0d3841",
+   "date": "2026-12-30",
+   "title": "Polish wind farms set a new output record of 9,366 MW, with 680 MW from the Baltic",
+   "summary": "Wind farms in Poland reached 9,366 MW in the early hours of 29 December, beating a record set three weeks earlier. Nearly 680 MW came from offshore turbines. The post Polish wind farms set a new output record of 9,366 MW, with 680 MW from the Baltic appeared first on Baltic Wind .",
+   "links": [
+    {
+     "label": "Baltic Wind — article",
+     "url": "https://balticwind.eu/polish-wind-farms-set-a-new-output-record-of-9366-mw-with-680-mw-from-the-baltic/",
+     "type": "press"
+    }
+   ],
+   "cos": [
+    "ALL"
+   ],
+   "publisher": "Baltic Wind",
+   "lang": "en",
+   "region": "National"
+  },
   {
    "id": "live-38d1dcbe43",
    "date": "2026-12-29",
